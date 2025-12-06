@@ -4,7 +4,7 @@ services:
   umami:
     image: ghcr.io/umami-software/umami:latest
     ports:
-      - "3000:3000"
+      - "${PORT}:${PORT}"
     environment:
       DATABASE_URL: ${DATABASE_URL}
       APP_SECRET: ${APP_SECRET}
@@ -15,3 +15,4 @@ services:
       interval: 5s
       timeout: 5s
       retries: 5
+
